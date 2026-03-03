@@ -1,0 +1,6 @@
+Flask
+gunicorn
+reportlab
+scikit-learn
+pandas
+joblib

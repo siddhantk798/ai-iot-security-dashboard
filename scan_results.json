@@ -1,0 +1,14 @@
+[
+  {
+    "alert": "Phishing link detected",
+    "ip": "185.199.108.153",
+    "packets": 450,
+    "timestamp": "Now"
+  },
+  {
+    "alert": "DDoS traffic detected",
+    "ip": "34.160.152.31",
+    "packets": 1200,
+    "timestamp": "Now"
+  }
+]

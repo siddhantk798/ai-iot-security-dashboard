@@ -1,0 +1,9 @@
+{
+    "url": "http://192.168.1.1/login",
+    "risk_score": 3,
+    "reasons": [
+        "URL contains IP address",
+        "Contains keyword: login"
+    ],
+    "timestamp": "2026-02-27 08:05:37.979249"
+}
